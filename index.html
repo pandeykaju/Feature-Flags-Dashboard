@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Real-time feature flag management dashboard">
+    <title>Feature Flags Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="dashboard">
+
+        <!-- Dashboard Header -->
+        <header class="dashboard-header">
+            <span class="eyebrow">FEATURE MANAGEMENT</span>
+            <h1>Feature Flags Dashboard</h1>
+            <p>Manage and monitor website features in real time.</p>
+        </header>
+
+        <!-- Summary Cards -->
+        <section class="summary">
+            <div class="summary-card">
+                <h3>Total Flags</h3>
+                <span id="total-count">3</span>
+            </div>
+
+            <div class="summary-card enabled-card">
+                <h3>Enabled</h3>
+                <span id="enabled-count">2</span>
+            </div>
+
+            <div class="summary-card disabled-card">
+                <h3>Disabled</h3>
+                <span id="disabled-count">1</span>
+            </div>
+        </section>
+
+        <!-- Feature Controls -->
+        <section class="control-panel">
+
+            <div class="section-header">
+                <h2>Feature Controls</h2>
+                <p>Toggle features without reloading the page.</p>
+            </div>
+
+            <!-- Announcement Banner Flag -->
+            <div class="feature-card">
+                <div class="feature-icon">📢</div>
+
+                <div class="feature-info">
+                    <h3>Announcement Banner</h3>
+                    <p>Display important website announcements.</p>
+                    <span class="status enabled" id="banner-status">
+                        Enabled
+                    </span>
+                </div>
+
+                <label class="switch">
+                    <input type="checkbox"
+                           id="banner-toggle"
+                           aria-label="Announcement Banner"
+                           checked>
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <!-- Dark Mode Flag -->
+            <div class="feature-card">
+                <div class="feature-icon">🌙</div>
+
+                <div class="feature-info">
+                    <h3>Dark Mode</h3>
+                    <p>Enable a dark appearance for the website.</p>
+                    <span class="status disabled" id="dark-status">
+                        Disabled
+                    </span>
+                </div>
+
+                <label class="switch">
+                    <input type="checkbox"
+                           id="dark-toggle"
+                           aria-label="Dark Mode">
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <!-- Feedback Widget Flag -->
+            <div class="feature-card">
+                <div class="feature-icon">💬</div>
+
+                <div class="feature-info">
+                    <h3>Feedback Widget</h3>
+                    <p>Display a feedback option for visitors.</p>
+                    <span class="status enabled" id="feedback-status">
+                        Enabled
+                    </span>
+                </div>
+
+                <label class="switch">
+                    <input type="checkbox"
+                           id="feedback-toggle"
+                           aria-label="Feedback Widget"
+                           checked>
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <!-- Reset Button -->
+            <div class="reset-container">
+                <button type="button" id="reset-btn">
+                    ↻ Reset to Defaults
+                </button>
+            </div>
+
+            <p id="notification" role="status"></p>
+
+        </section>
+
+        <!-- Live Website Preview -->
+        <section class="preview-section">
+
+            <div class="preview-header">
+                <h2>Live Website Preview</h2>
+                <span class="live-indicator">● Live</span>
+            </div>
+
+            <div id="website-preview" class="website-preview">
+
+                <!-- Announcement Banner -->
+                <div id="announcement-banner" class="announcement-banner">
+                    🎉 Exciting new features are now available!
+                </div>
+
+                <!-- Website Content -->
+                <div class="website-content">
+                    <h2>Welcome to Our Website</h2>
+                    <p>Experience features that update instantly.</p>
+                    <p>Use the feature controls to customize this preview.</p>
+                </div>
+
+                <!-- Feedback Widget -->
+                <div id="feedback-widget" class="feedback-widget">
+                    <button type="button" id="feedback-btn">
+                        💬 Feedback
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer class="dashboard-footer">
+            <p>Feature Flags Dashboard | Built with HTML, CSS &amp; JavaScript</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
